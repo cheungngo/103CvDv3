@@ -1,0 +1,197 @@
+==================================================================================================================
+STUDY 103CvD v3: MULTI-COHORT META-ANALYSIS, DUPILUMAB RESIDUAL PERSISTENCE & STRATUM LINCS BRIDGE
+==================================================================================================================
+Generated (UTC) : 2026-11-29 13:38:36 UTC
+Runtime         : 20.1 s
+
+--- 1. CROSS-COHORT RANDOM-EFFECTS META-ANALYSIS OF BASELINE ELEVATION (DEDUPLICATED SUBJECTS, ALL k=5) ---
+     family                      module  k  meta_est   ci95_lo   ci95_hi  I2_pct   meta_p     q_BH
+    PRIMARY     CUR_NAMPT_PARP_Effector  4  1.299006  0.571256  2.026756    82.9   0.0005   0.0017
+    PRIMARY       CUR_NMNAT_Homeostatic  4 -1.194954 -1.873829 -0.516080    80.9   0.0006   0.0017
+    PRIMARY    CUR_CD38_NNMT_MethylSink  4  0.402513 -0.287564  1.092590    83.6   0.2529   0.2759
+    PRIMARY LINCS_NAD_DeNovo_Kynurenine  4  0.715440  0.162673  1.268207    73.6   0.0112   0.0224
+    PRIMARY  LINCS_FcEpsilonRI_Proximal  4  0.694834  0.194674  1.194993    67.8   0.0065   0.0155
+    PRIMARY    LINCS_FcEpsilonRI_Shared  4  0.796120  0.024878  1.567361    86.1   0.0431   0.0639
+    PRIMARY LINCS_Prespecified_GSH_Core  4 -0.063177 -1.168702  1.042349    93.4   0.9108   0.9108
+    PRIMARY           STRATUM_PDE4_Axis  4  0.634181  0.005748  1.262614    79.9   0.0479   0.0639
+EXPLORATORY       CUR_HCAR2_PGD2_Bypass  4 -1.347632 -2.151869 -0.543396    85.9   0.0010   0.0041
+EXPLORATORY          CUR_GSH_LTC4S_Flux  4  0.319426 -0.454652  1.093503    87.0   0.4186   0.4784
+EXPLORATORY     CUR_H2S_TRPA1_MastFlare  4 -1.050119 -1.514431 -0.585806    60.8 9.30e-06 7.44e-05
+    PRIMARY    CUR_NNMT_minus_HNMT_Sink  4  0.814044  0.428260  1.199829    46.3 3.54e-05   0.0002
+    PRIMARY       GOBP_ADP_Ribosylation  4  1.327734  1.040583  1.614885     0.0 1.27e-19 1.53e-18
+    PRIMARY   GOBP_Mast_Cell_Activation  4  0.867815  0.117962  1.617667    84.9   0.0233   0.0400
+    PRIMARY         KEGG_Nicotinate_NAD  4 -0.497015 -1.256601  0.262570    86.4   0.1997   0.2396
+EXPLORATORY       GOBP_NAD_Biosynthesis  4  0.366892 -0.069515  0.803298    59.9   0.0994   0.1325
+EXPLORATORY      KEGG_Glutathione_Metab  4 -1.059642 -2.203335  0.084050    93.2   0.0694   0.1110
+EXPLORATORY   GOBP_Leukotriene_Biosynth  4 -0.964660 -1.901658 -0.027662    90.4   0.0436   0.0872
+EXPLORATORY       KEGG_Arachidonic_Acid  4 -1.119391 -1.885121 -0.353661    85.3   0.0042   0.0111
+EXPLORATORY        GOBP_Histamine_Metab  4 -0.017763 -0.732941  0.697414    85.0   0.9612   0.9612
+
+--- 2. CROSS-COHORT META-CORRELATION WITH STRATUM 6-GENE SCORE & SCORAD ---
+     family                      module  k_6Gene  meta_rho_6Gene  I2_6Gene  p_6Gene     q_BH  k_SCORAD  meta_rho_SCORAD p_SCORAD
+    PRIMARY     CUR_NAMPT_PARP_Effector        4        0.414871       0.0 7.21e-07 1.73e-06         2         0.401851   0.0019
+    PRIMARY       CUR_NMNAT_Homeostatic        4       -0.173268      61.5   0.2618   0.3142         2        -0.081620   0.5515
+    PRIMARY    CUR_CD38_NNMT_MethylSink        4        0.258142       0.0   0.0030   0.0052         2         0.275566   0.0395
+    PRIMARY LINCS_NAD_DeNovo_Kynurenine        4        0.623081      84.6   0.0031   0.0052         2         0.362212   0.0057
+    PRIMARY  LINCS_FcEpsilonRI_Proximal        4        0.654559      55.1 5.07e-08 2.03e-07         2         0.246970   0.0664
+    PRIMARY    LINCS_FcEpsilonRI_Shared        4        0.165901      37.4   0.1609   0.2145         2         0.302610   0.0230
+    PRIMARY LINCS_Prespecified_GSH_Core        4        0.024634      40.1   0.8406   0.8857         2         0.228980   0.0897
+    PRIMARY           STRATUM_PDE4_Axis        4        0.527695       0.0 4.44e-11 2.67e-10         2        -0.221471   0.7285
+EXPLORATORY       CUR_HCAR2_PGD2_Bypass        4       -0.232402      26.5   0.0293   0.1171         2         0.244052   0.4346
+EXPLORATORY          CUR_GSH_LTC4S_Flux        4        0.236057       0.0   0.0069   0.0554         2        -0.032993   0.9327
+EXPLORATORY     CUR_H2S_TRPA1_MastFlare        4       -0.199023      56.6   0.1678   0.2773         2        -0.239356   0.0756
+    PRIMARY    CUR_NNMT_minus_HNMT_Sink        4        0.257600      72.8   0.1574   0.2145         2         0.445041   0.0005
+    PRIMARY       GOBP_ADP_Ribosylation        4        0.430465       0.0 2.36e-07 7.07e-07         2         0.294408   0.0272
+    PRIMARY   GOBP_Mast_Cell_Activation        4        0.631942       0.0 6.35e-17 7.62e-16         2         0.391530   0.0026
+    PRIMARY         KEGG_Nicotinate_NAD        4       -0.025063      69.0   0.8857   0.8857         2         0.239007   0.0760
+EXPLORATORY       GOBP_NAD_Biosynthesis        4        0.230081      74.0   0.2188   0.2917         2         0.325735   0.0139
+EXPLORATORY      KEGG_Glutathione_Metab        4       -0.066311       0.0   0.4560   0.5212         2         0.406827   0.2656
+EXPLORATORY   GOBP_Leukotriene_Biosynth        4        0.120707       0.0   0.1733   0.2773         2         0.166591   0.2209
+EXPLORATORY       KEGG_Arachidonic_Acid        4       -0.130160       0.0   0.1417   0.2773         2         0.045520   0.7402
+EXPLORATORY        GOBP_Histamine_Metab        4        0.008097       0.0   0.9276   0.9276         2        -0.045575   0.8477
+
+--- 3. PAIRED TRIAL DiD: DUPILUMAB W16 (ANCOVA) & CRISABOROLE D15 (SPLIT-BODY WILCOXON) ---
+    trial      family                      module  n_act  n_ctl  active_delta  control_delta   DiD_est DiD_pval   q_BH
+GSE130588     PRIMARY     CUR_NAMPT_PARP_Effector     17     11     -0.824987      -0.524435 -0.358827   0.1759 0.3518
+GSE130588     PRIMARY       CUR_NMNAT_Homeostatic     17     11      0.207337       0.250255  0.155579   0.4963 0.6001
+GSE130588     PRIMARY    CUR_CD38_NNMT_MethylSink     17     11     -0.419554       0.079939 -0.745160   0.0199 0.0780
+GSE130588     PRIMARY LINCS_NAD_DeNovo_Kynurenine     17     11     -0.958637      -0.505371 -0.912006   0.0978 0.2348
+GSE130588     PRIMARY  LINCS_FcEpsilonRI_Proximal     17     11     -0.220636      -0.012592 -0.165842   0.2647 0.4236
+GSE130588     PRIMARY    LINCS_FcEpsilonRI_Shared     17     11     -0.206793      -0.156611 -0.012938   0.9290 0.9290
+GSE130588     PRIMARY LINCS_Prespecified_GSH_Core     17     11     -0.152658       0.039353 -0.152361   0.2824 0.4236
+GSE130588     PRIMARY           STRATUM_PDE4_Axis     17     11     -0.026257       0.156007 -0.411680   0.0260 0.0780
+GSE130588 EXPLORATORY       CUR_HCAR2_PGD2_Bypass     17     11      0.008599      -0.026235  0.245766   0.2994 0.9451
+GSE130588 EXPLORATORY          CUR_GSH_LTC4S_Flux     17     11      0.013766      -0.015032 -0.023952   0.8466 0.9451
+GSE130588 EXPLORATORY     CUR_H2S_TRPA1_MastFlare     17     11      0.003028       0.014521  0.033125   0.7461 0.9451
+GSE130588     PRIMARY    CUR_NNMT_minus_HNMT_Sink     17     11     -2.103751       0.236178 -1.163070   0.0252 0.0780
+GSE130588     PRIMARY       GOBP_ADP_Ribosylation     17     11     -0.203223      -0.194487 -0.059044   0.5736 0.6258
+GSE130588     PRIMARY   GOBP_Mast_Cell_Activation     17     11     -0.527033      -0.027987 -0.392827   0.0170 0.0780
+GSE130588     PRIMARY         KEGG_Nicotinate_NAD     17     11     -0.117477      -0.110479 -0.105978   0.5001 0.6001
+GSE130588 EXPLORATORY       GOBP_NAD_Biosynthesis     17     11     -0.559582      -0.380804 -0.490017   0.1253 0.9451
+GSE130588 EXPLORATORY      KEGG_Glutathione_Metab     17     11     -0.133356      -0.090230  0.032023   0.8007 0.9451
+GSE130588 EXPLORATORY   GOBP_Leukotriene_Biosynth     17     11     -0.249296      -0.028134 -0.015434   0.9220 0.9451
+GSE130588 EXPLORATORY       KEGG_Arachidonic_Acid     17     11     -0.148544      -0.165671  0.023923   0.8421 0.9451
+GSE130588 EXPLORATORY        GOBP_Histamine_Metab     17     11     -0.097611      -0.055650 -0.006353   0.9451 0.9451
+GSE133477     PRIMARY     CUR_NAMPT_PARP_Effector     39     37     -0.758005      -0.102580 -0.797811 3.13e-05 0.0004
+GSE133477     PRIMARY       CUR_NMNAT_Homeostatic     39     37      0.577109       0.275798  0.368891   0.1718 0.2577
+GSE133477     PRIMARY    CUR_CD38_NNMT_MethylSink     39     37     -0.611288      -0.404719 -0.540462   0.0152 0.0608
+GSE133477     PRIMARY LINCS_NAD_DeNovo_Kynurenine     39     37      0.011342       0.254944 -0.275903   0.0490 0.0981
+GSE133477     PRIMARY  LINCS_FcEpsilonRI_Proximal     39     37      0.137078       0.181397  0.092923   0.9881 0.9881
+GSE133477     PRIMARY    LINCS_FcEpsilonRI_Shared     39     37     -0.416387      -0.202836 -0.305651   0.0336 0.0981
+GSE133477     PRIMARY LINCS_Prespecified_GSH_Core     39     37     -0.392066      -0.372869 -0.017398   0.7204 0.7859
+GSE133477     PRIMARY           STRATUM_PDE4_Axis     39     37     -0.030252      -0.030433 -0.194447   0.2743 0.3657
+GSE133477 EXPLORATORY       CUR_HCAR2_PGD2_Bypass     39     37      0.274502       0.101414  0.133621   0.2486 0.4972
+GSE133477 EXPLORATORY          CUR_GSH_LTC4S_Flux     39     37     -0.189394      -0.115300 -0.001950   0.9643 0.9762
+GSE133477 EXPLORATORY     CUR_H2S_TRPA1_MastFlare     39     37      0.255907      -0.220365  0.439271   0.0023 0.0181
+GSE133477     PRIMARY    CUR_NNMT_minus_HNMT_Sink     39     37     -0.942295      -0.058423 -0.994473   0.0002 0.0010
+GSE133477     PRIMARY       GOBP_ADP_Ribosylation     39     37     -0.002397       0.092280 -0.124727   0.1491 0.2555
+GSE133477     PRIMARY   GOBP_Mast_Cell_Activation     39     37     -0.110151       0.094418 -0.160030   0.0423 0.0981
+GSE133477     PRIMARY         KEGG_Nicotinate_NAD     39     37     -0.001703      -0.021873  0.004146   0.3160 0.3793
+GSE133477 EXPLORATORY       GOBP_NAD_Biosynthesis     39     37     -0.057685       0.114816 -0.185378   0.0349 0.1396
+GSE133477 EXPLORATORY      KEGG_Glutathione_Metab     39     37     -0.020100      -0.131440  0.021615   0.6545 0.9606
+GSE133477 EXPLORATORY   GOBP_Leukotriene_Biosynth     39     37      0.050448       0.059513 -0.042829   0.7204 0.9606
+GSE133477 EXPLORATORY       KEGG_Arachidonic_Acid     39     37     -0.064279      -0.033549 -0.014757   0.9762 0.9762
+GSE133477 EXPLORATORY        GOBP_Histamine_Metab     39     37     -0.037762       0.126358 -0.192184   0.0800 0.2134
+
+--- 4. DUPILUMAB W16 RESIDUAL PERSISTENCE vs. HEALTHY CTRL (% PATIENTS STILL > CTRL p90) ---
+     family                      module baseline_direction  baseline_delta  n_w16  residual_delta_vs_CTRL  pct_refractory_p90 residual_mwu_p     q_BH
+EXPLORATORY       KEGG_Arachidonic_Acid               DOWN       -0.745041     17               -0.993280                94.1       6.27e-07 5.01e-06
+EXPLORATORY      KEGG_Glutathione_Metab               DOWN       -0.896728     17               -0.916977                94.1       2.15e-06 5.73e-06
+EXPLORATORY   GOBP_Leukotriene_Biosynth               DOWN       -1.137070     17               -1.252672                88.2       1.85e-06 5.73e-06
+    PRIMARY       CUR_NMNAT_Homeostatic               DOWN       -1.529659     17               -1.304738                82.4       1.41e-05 8.44e-05
+    PRIMARY    CUR_CD38_NNMT_MethylSink               DOWN       -0.299240     17               -1.230136                82.4       2.78e-05   0.0001
+    PRIMARY LINCS_NAD_DeNovo_Kynurenine               DOWN       -0.350377     17               -1.330895                76.5         0.0003   0.0008
+    PRIMARY         KEGG_Nicotinate_NAD               DOWN       -0.478353     17               -0.751457                76.5       1.22e-05 8.44e-05
+EXPLORATORY       GOBP_NAD_Biosynthesis               DOWN       -0.456248     17               -1.209919                70.6         0.0004   0.0005
+EXPLORATORY       CUR_HCAR2_PGD2_Bypass               DOWN       -1.189231     17               -1.081220                64.7       2.12e-05 4.25e-05
+    PRIMARY LINCS_Prespecified_GSH_Core               DOWN       -0.424033     17               -0.404877                64.7         0.0004   0.0009
+EXPLORATORY     CUR_H2S_TRPA1_MastFlare               DOWN       -0.442732     17               -0.406052                58.8         0.0002   0.0003
+    PRIMARY           STRATUM_PDE4_Axis                 UP        0.736236     17                0.572404                41.2         0.0070   0.0120
+    PRIMARY  LINCS_FcEpsilonRI_Proximal                 UP        0.233669     17               -0.125831                29.4         0.8909   0.9151
+EXPLORATORY        GOBP_Histamine_Metab               DOWN       -0.314232     17               -0.377659                29.4         0.0006   0.0007
+EXPLORATORY          CUR_GSH_LTC4S_Flux               DOWN       -0.127714     17               -0.089476                29.4         0.1238   0.1238
+    PRIMARY       GOBP_ADP_Ribosylation                 UP        0.471760     17                0.163536                23.5         0.1477   0.1970
+    PRIMARY     CUR_NAMPT_PARP_Effector                 UP        0.810654     17               -0.085988                17.6         0.9151   0.9151
+    PRIMARY    LINCS_FcEpsilonRI_Shared               DOWN       -0.116161     17               -0.351375                17.6         0.0851   0.1276
+    PRIMARY    CUR_NNMT_minus_HNMT_Sink                 UP        1.959303     17                0.214560                11.8         0.4739   0.5687
+    PRIMARY   GOBP_Mast_Cell_Activation                 UP        0.226453     17               -0.549105                 5.9         0.0016   0.0032
+
+--- 5. LONGITUDINAL ΔMODULE vs. ΔSCORAD / ΔEASI COUPLING IN GSE130588 ---
+     family                      module  n_dSCORAD  rho_dSCORAD p_dSCORAD  n_dEASI  rho_dEASI p_dEASI
+    PRIMARY     CUR_NAMPT_PARP_Effector         28     0.386426    0.0422       28   0.447181  0.0170
+    PRIMARY       CUR_NMNAT_Homeostatic         28    -0.216749    0.2679       28  -0.114943  0.5603
+    PRIMARY    CUR_CD38_NNMT_MethylSink         28     0.310892    0.1073       28   0.290640  0.1335
+    PRIMARY LINCS_NAD_DeNovo_Kynurenine         28     0.364532    0.0565       28   0.235906  0.2268
+    PRIMARY  LINCS_FcEpsilonRI_Proximal         28     0.417625    0.0270       28   0.176245  0.3696
+    PRIMARY    LINCS_FcEpsilonRI_Shared         28     0.017515    0.9295       28   0.047072  0.8120
+    PRIMARY LINCS_Prespecified_GSH_Core         28    -0.058019    0.7693       28  -0.157635  0.4231
+    PRIMARY           STRATUM_PDE4_Axis         28     0.397920    0.0360       28   0.348659  0.0690
+EXPLORATORY       CUR_HCAR2_PGD2_Bypass         28    -0.070060    0.7231       28  -0.059661  0.7630
+EXPLORATORY          CUR_GSH_LTC4S_Flux         28    -0.081554    0.6799       28  -0.239737  0.2192
+EXPLORATORY     CUR_H2S_TRPA1_MastFlare         28    -0.096880    0.6238       28  -0.324576  0.0920
+    PRIMARY    CUR_NNMT_minus_HNMT_Sink         28     0.495895    0.0073       28   0.336070  0.0804
+    PRIMARY       GOBP_ADP_Ribosylation         28     0.315271    0.1022       28   0.340996  0.0758
+    PRIMARY   GOBP_Mast_Cell_Activation         28     0.622879    0.0004       28   0.435687  0.0205
+    PRIMARY         KEGG_Nicotinate_NAD         28     0.341544    0.0753       28   0.288451  0.1366
+EXPLORATORY       GOBP_NAD_Biosynthesis         28     0.355774    0.0632       28   0.217843  0.2654
+EXPLORATORY      KEGG_Glutathione_Metab         28    -0.044335    0.8227       28  -0.093049  0.6377
+EXPLORATORY   GOBP_Leukotriene_Biosynth         28     0.213465    0.2754       28   0.098522  0.6179
+EXPLORATORY       KEGG_Arachidonic_Acid         28    -0.073892    0.7086       28  -0.103448  0.6004
+EXPLORATORY        GOBP_Histamine_Metab         28    -0.025178    0.8988       28  -0.186645  0.3416
+
+--- 6. DRIVER GENE DECOMPOSITION (DiD + W16 % REFRACTORY > CTRL p90) ---
+   cohort    gene  base_delta_z  trial_DiD trial_DiD_p  W16_pct_refractory_p90
+GSE130588   NAMPT      0.874222  -0.378660      0.2539                     5.9
+GSE130588  NMNAT1     -1.447520  -0.208288      0.4417                    64.7
+GSE130588  NMNAT2     -1.806367   0.441084      0.2052                    41.2
+GSE130588   PARP1      0.643138   0.016538      0.9816                    17.6
+GSE130588   PARP9      1.329974  -1.047173      0.0072                    29.4
+GSE130588  PARP14      2.044977  -0.377653      0.4937                    64.7
+GSE130588    IDO1     -0.951608  -1.473617      0.4252                    70.6
+GSE130588    KYNU      1.412712  -1.089238      0.0077                    11.8
+GSE130588    CD38     -0.392360  -1.278255      0.1653                   100.0
+GSE130588    NNMT      0.855464  -1.009649      0.0450                     0.0
+GSE130588    HNMT     -1.379650   0.035467      0.8766                    64.7
+GSE130588    AHCY     -2.160924  -0.308994      0.2801                   100.0
+GSE130588   MAT2A      0.428230  -0.339822      0.3309                     0.0
+GSE130588 SLC7A11      0.862553   0.189466      0.7008                    35.3
+GSE130588    GCLC     -0.195261  -0.555235      0.4758                    11.8
+GSE130588    GCLM      1.747635  -0.090240      0.7317                   100.0
+GSE130588     GSR     -1.367706   0.458446      0.1252                    58.8
+GSE130588   ALOX5      1.021345  -0.243972      0.3494                    11.8
+GSE130588 ALOX5AP     -1.454107  -0.279977      0.1751                    52.9
+GSE130588   LTC4S     -1.253218  -0.054035      0.5461                    88.2
+GSE130588   PDE4B      0.574241  -0.004173      0.9932                    29.4
+GSE130588   PDE4C      2.976688  -0.086104      0.6971                   100.0
+GSE130588   PDE4D     -0.181610  -0.953169      0.0591                    17.6
+GSE130588  FCER1A     -0.337929   0.496194      0.3047                    35.3
+GSE130588     SYK      1.342254  -0.300115      0.2731                    35.3
+GSE130588   HPGDS     -3.469383   0.699224      0.2535                    88.2
+GSE130588  TPSAB1     -1.728700  -0.619111      0.1352                    52.9
+GSE130588     HDC      0.540627  -0.200002      0.3926                     0.0
+GSE133477   NAMPT      2.323081  -1.733513      0.0159                     NaN
+GSE133477  NMNAT1     -0.341742  -0.092748      0.8580                     NaN
+GSE133477  NMNAT2     -1.775622   0.607522      0.0653                     NaN
+GSE133477   PARP1      0.977033  -0.582957      0.0189                     NaN
+GSE133477   PARP9      1.374206  -0.453111      0.0065                     NaN
+GSE133477  PARP14      1.601886  -0.457267      0.0159                     NaN
+GSE133477    IDO1     -0.207177  -0.133078      0.0082                     NaN
+GSE133477    KYNU      2.365583  -0.983387      0.0062                     NaN
+GSE133477    NNMT      0.586511  -0.852639      0.0041                     NaN
+GSE133477    HNMT     -0.137720   0.196512      0.3308                     NaN
+GSE133477    AHCY      1.630323  -0.353061      0.1866                     NaN
+GSE133477   MAT2A      0.775981  -0.657299      0.0423                     NaN
+GSE133477 SLC7A11      1.293066  -0.064267      0.8933                     NaN
+GSE133477    GCLC      1.755129  -0.072533      0.9762                     NaN
+GSE133477    GCLM      0.268579  -0.361459      0.1917                     NaN
+GSE133477     GSR     -0.220175   0.488629      0.0233                     NaN
+GSE133477   ALOX5      0.426470   0.486790      0.7770                     NaN
+GSE133477 ALOX5AP      1.444538  -0.426772      0.1105                     NaN
+GSE133477   PDE4B      0.833201  -0.539684      0.0298                     NaN
+GSE133477   PDE4C     -0.146997   0.556911      0.1815                     NaN
+GSE133477   PDE4D      0.318350  -0.897213      0.0323                     NaN
+GSE133477  FCER1A     -0.064019  -0.078335      0.7204                     NaN
+GSE133477     SYK      0.675648   0.005094      0.9287                     NaN
+GSE133477   HPGDS     -1.257333   0.265496      0.1718                     NaN
+GSE133477  TPSAB1      0.074985   0.349002      0.4461                     NaN
+GSE133477     HDC     -0.053995   0.207378      0.7204                     NaN
